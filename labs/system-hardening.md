@@ -10,3 +10,22 @@ These are recorded lab observations, not a benchmark or production capacity resu
 
 ## Lessons
 Limit unnecessary services, monitor resource and network usage, test restore procedures, and design network-level availability defenses with the expected traffic patterns in mind. No traffic-generation commands are published.
+
+## CIA perspective
+
+| Control / action | Main benefit |
+| --- | --- |
+| Security updates and supported software | Reduce exposure to known vulnerabilities |
+| Least-privilege account use | Limit impact of compromised or misused credentials |
+| Disable unused remote services | Reduce exposed service surface |
+| Endpoint protection | Detect and respond to suspicious software |
+| Backup and restore testing | Recover critical information and service availability |
+| Firewall filtering and traffic monitoring | Reduce unnecessary connectivity and identify unusual traffic |
+
+The supporting research covered ransomware, worms and botnet threats, including WannaCry, Emotet and Conficker. Those cases were literature-based examples; they were not malware samples executed in the lab.
+
+## Availability engineering observation
+
+The isolated traffic exercise deliberately stressed a private lab segment. The before/during latency ranges, timeouts and unstable service behavior provide qualitative evidence of the impact of network congestion. It is important to distinguish this demonstration from an actual distributed botnet attack or an enterprise-scale performance benchmark.
+
+The report proposes filtering and limiting suspicious UDP traffic to protect availability. A stronger validation would compare representative legitimate workloads with and without protective controls and record latency, loss, throughput and alert behavior.

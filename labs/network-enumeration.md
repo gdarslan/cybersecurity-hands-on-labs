@@ -11,3 +11,17 @@ Open ports indicate responding services; filtered results indicate that probes d
 
 ## Defensive follow-up
 Review whether discovered services are necessary, restrict management and SMB reachability to approved segments, and correlate scan observations with firewall and IDS logs. Exact lab addresses and commands from the source are excluded.
+
+## Comparison of scan results
+
+| Exercise | Reported observation |
+| --- | --- |
+| Host discovery | Test machines reachable within the VLAN |
+| TCP SYN enumeration | RPC, NetBIOS/SMB and additional Windows services responded |
+| TCP connect comparison | NetBIOS/SMB reachable; several other services filtered |
+| UDP enumeration | NetBIOS name service response; ambiguous results on other ports |
+| Service/OS identification | Explored service-version information and OS fingerprinting |
+
+Different discovery methods may produce different evidence because connection behavior, protocol semantics and firewall rules affect the response. UDP silence should not automatically be interpreted as an open port; it may be ambiguous.
+
+The original exercise included scanning snapshots and service identification. The public version omits exact host addresses and does not attribute uncertain operating-system detections to a confirmed host. In a security review, I would validate service ownership and business purpose with the system administrator before recommending restrictions.

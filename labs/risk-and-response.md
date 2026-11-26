@@ -19,3 +19,23 @@ Any real incident would require appropriate evidence preservation and a case-spe
 
 ## Lessons
 The exercise demonstrated the importance of clear ownership, prioritization, documented decisions and rehearsed recovery procedures.
+
+## Qualitative risk assessment
+
+The source includes a cloud-environment risk analysis and control selection exercise.
+
+| Risk | Potential impact | Proposed control |
+| --- | --- | --- |
+| Excessive traffic | Service interruption | Rate limiting and capacity planning |
+| Phishing and credential theft | Unauthorized account access | MFA, awareness and mail filtering |
+| Sensitive-data disclosure | Confidentiality and business impact | Encryption, least privilege and access logging |
+| Insider mistake | Accidental exposure or configuration error | Training, access review and data-loss prevention |
+| Third-party failure | Dependency-related downtime | Redundancy and fallback procedures |
+
+Controls were chosen by relating them to the asset and security property at risk. This was a qualitative classroom assessment, not an institutional security audit or evidence that the measures were deployed.
+
+## Professional practice
+
+The incident-response exercise defined response ownership and priority, then described isolation, investigation, recovery and post-incident improvement. It highlighted the difference between recovering service and establishing that a security incident is fully understood. The original portfolio also covered responsible disclosure and ethical testing boundaries: establish authorization and scope, protect sensitive evidence and report findings to the appropriate owner.
+
+The BlueKeep exercise was vulnerability research and risk interpretation, while the ransomware example was a fictional response scenario. Both are distinguished from the hands-on configuration labs in this repository.
