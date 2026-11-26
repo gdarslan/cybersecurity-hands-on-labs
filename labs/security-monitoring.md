@@ -50,3 +50,16 @@ FastNetMon introduced a different perspective: anomalous traffic rates may be re
 ## Verification and limitations
 
 The documented results include detections of test network scans, unusual remote-access/application traffic, internal ICMP flooding and traffic spikes. They do not include a measured false-positive rate, complete packet-loss statistics or a validated automatic mitigation pipeline. The next iteration would collect labeled test events, record expected/actual alerts and measure prevention behavior with a safe rollback plan.
+
+## Detection review workflow
+
+```mermaid
+flowchart LR
+    T["Lab traffic"] --> S["Suricata alerts"]
+    T --> F["FastNetMon traffic metrics"]
+    S --> A["Review context"]
+    F --> A
+    A --> C["Investigate and tune"]
+```
+
+*Conceptual analyst workflow informed by the monitoring labs; it is not an automated response pipeline.*

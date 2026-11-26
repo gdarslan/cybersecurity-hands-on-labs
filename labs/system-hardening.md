@@ -29,3 +29,17 @@ The supporting research covered ransomware, worms and botnet threats, including 
 The isolated traffic exercise deliberately stressed a private lab segment. The before/during latency ranges, timeouts and unstable service behavior provide qualitative evidence of the impact of network congestion. It is important to distinguish this demonstration from an actual distributed botnet attack or an enterprise-scale performance benchmark.
 
 The report proposes filtering and limiting suspicious UDP traffic to protect availability. A stronger validation would compare representative legitimate workloads with and without protective controls and record latency, loss, throughput and alert behavior.
+
+## Endpoint hardening checks
+
+```mermaid
+flowchart TD
+    E["Windows lab endpoint"] --> U["Update status"]
+    E --> F["Firewall status"]
+    E --> R["Review enabled services and exposure"]
+    U --> V["Baseline security review"]
+    F --> V
+    R --> V
+```
+
+*Illustrative checklist based on the original endpoint hardening exercise.*

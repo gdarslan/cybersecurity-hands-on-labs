@@ -27,3 +27,15 @@ The source contains screenshots from Server Manager, account creation, domain-jo
 The accompanying exercise defined a conceptual organization with administrator and business roles. It separated maintenance privileges from ordinary read/write project access and emphasized protecting critical folders. These role descriptions were proposed policy rather than a fully verified access-control test matrix.
 
 From an infrastructure perspective, this exercise connected DNS, directory services, authentication and client configuration. The next validation would test actual group memberships, allowed and denied resource access, account disablement behavior, policy application and privileged-account logging.
+
+## Identity verification workflow
+
+```mermaid
+flowchart LR
+    C["Lab workstation"] --> D["Domain controller"]
+    D --> S["Centralized authentication"]
+    S --> R["Domain membership verified"]
+    D --> N["DNS for domain discovery"]
+```
+
+*Logical view of the Active Directory exercise. Domain and device names are intentionally omitted.*

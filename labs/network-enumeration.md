@@ -25,3 +25,16 @@ Review whether discovered services are necessary, restrict management and SMB re
 Different discovery methods may produce different evidence because connection behavior, protocol semantics and firewall rules affect the response. UDP silence should not automatically be interpreted as an open port; it may be ambiguous.
 
 The original exercise included scanning snapshots and service identification. The public version omits exact host addresses and does not attribute uncertain operating-system detections to a confirmed host. In a security review, I would validate service ownership and business purpose with the system administrator before recommending restrictions.
+
+## Enumeration interpretation
+
+```mermaid
+flowchart LR
+    S["Authorized lab scan"] --> P["Port-state observations"]
+    P --> O["Open: service reachable"]
+    P --> F["Filtered: response restricted"]
+    O --> R["Review service exposure"]
+    F --> R
+```
+
+*Conceptual diagram of defensive port-state interpretation, not actual scan output.*

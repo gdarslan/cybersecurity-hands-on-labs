@@ -48,3 +48,15 @@ The table represents the intended lab policy, not a complete exported firewall r
 | Linux host | SSH connection successful | Remote administration path functional |
 
 The report's screenshots substantiate these positive-path observations. A production design should additionally restrict management interfaces, specify per-role VPN authorization, use stronger identity controls where applicable, and test unauthorized routes.
+
+## Segmentation verification
+
+```mermaid
+flowchart LR
+    R["Authorized remote client"] --> V["VPN tunnel"]
+    V --> F["Firewall policy"]
+    F --> I["Permitted internal resources"]
+    F -.-> B["Unauthorized paths restricted"]
+```
+
+*Illustrative intended access policy; the source documents positive connectivity checks, not exhaustive testing of blocked paths.*

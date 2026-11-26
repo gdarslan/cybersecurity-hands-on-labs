@@ -42,3 +42,15 @@ This was a local fix demonstrated against the tested inputs. It was not a compre
 ## WAF findings in context
 
 The ModSecurity comparison demonstrates that blocking one suspicious request does not establish protection against all vulnerability classes. The file-upload observation particularly highlights the responsibility of application-side controls: restrict permitted file types, prevent uploaded content from executing, manage storage location and enforce access controls. Ruleset tuning and regression tests should complement these controls rather than replace them.
+
+## WAF comparison
+
+```mermaid
+flowchart LR
+    R["Controlled test request"] --> A["ModSecurity / OWASP CRS"]
+    A --> B["Observed blocked request"]
+    A --> D["Remaining application-side weakness"]
+    D --> M["Server-side validation and secure handling"]
+```
+
+*Conceptual comparison of the reported WAF outcomes, not a claim that all attacks were prevented.*

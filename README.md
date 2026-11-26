@@ -27,12 +27,30 @@ A collection of practical cybersecurity exercises and case studies covering netw
 - Modified vulnerable PHP input handling during a Docker-based coding workshop and validated both a legitimate input and a rejected invalid input.
 - Documented availability changes during a private-VLAN test, then related the observations to traffic controls and monitoring.
 
+## Lab coverage at a glance
+
+```mermaid
+flowchart TD
+    L["Cybersecurity laboratory portfolio"] --> N["Network defense"]
+    L --> M["Monitoring and detection"]
+    L --> I["Identity and access"]
+    L --> A["Application security"]
+    L --> H["System hardening"]
+    N --> V["pfSense / OpenVPN"]
+    M --> S["Suricata / FastNetMon"]
+    I --> D["AD DS / DNS"]
+    A --> W["DVWA / ModSecurity"]
+    H --> F["Windows Update / Firewall"]
+```
+
+*Illustrative overview of the exercises, not a single deployed network.* Detailed diagrams and results appear in the linked lab notes.
+
 ## How to read these labs
 
 Each linked document identifies its objective, environment, implementation, observed results, security reasoning and limitations. Risk analysis and incident-response scenarios are identified as research or fictional exercises, not actual incidents. Historical observations come from the submitted BoK; the public summary is not a fresh re-test.
 
 ## Portfolio scope
 
-These labs demonstrate foundational networking, troubleshooting and defensive security skills. Offensive tests were carried out within educational or controlled laboratory environments as documented in the source portfolio. The notes describe outcomes and lessons without publishing attack recipes, raw captures, passwords, institutional network identifiers or private screenshots. They are historical lab summaries rather than production-ready configuration or independently repeated tests.
+These labs demonstrate foundational networking, troubleshooting and defensive security skills. Offensive tests were carried out within educational or controlled laboratory environments as documented in the source portfolio. The notes describe outcomes and lessons without publishing attack recipes, raw captures, passwords, institutional network identifiers or screenshots containing network identifiers or private information. They are historical lab summaries rather than production-ready configuration or independently repeated tests.
 
 My related [individual wireless research](https://github.com/gdarslan/wpa2-enterprise-security-research) covers WPA2-Enterprise, 802.1X and Evil Twin resilience.
